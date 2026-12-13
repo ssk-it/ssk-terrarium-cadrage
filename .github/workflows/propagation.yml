@@ -57,6 +57,8 @@ jobs:
 
       - uses: ssk-it/ssk-canon-action@main
         with:
+          application-id: ${{ vars.SSK_CANON_APP_ID }}
+          application-cle: ${{ secrets.SSK_CANON_APP_CLE }}
           referentiel: '.'
           appliquer: 'true'
           commiter: 'true'
