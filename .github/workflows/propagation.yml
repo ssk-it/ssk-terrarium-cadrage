@@ -33,6 +33,9 @@ permissions:
   pull-requests: write
   # Cette demande, ouverte par le jeton de l'automatisation, ne déclenche aucun
   # workflow : la propagation y lance elle-même la vérification requise.
+  # La demande de propagation, ouverte par le jeton de l'automatisation, ne déclenche aucun
+  # workflow : l'action y publie elle-même le statut `verifier` qu'exige la branche principale.
+  statuses: write
   actions: write
 
 # Deux merges rapprochés ne doivent pas propager en parallèle : le second
